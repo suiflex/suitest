@@ -527,11 +527,11 @@ wheels = [
 
 [[package]]
 name = "cuid2"
-version = "2.2.1"
+version = "3.1.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/cd/ab/04c675a9ca6fd9277877de10ae29ada62a10ef895bbc493c08fd7ee86e6b/cuid2-2.2.1.tar.gz", hash = "sha256:f7d183b5988de4be691e4077beaa0e7932a5ee80fe1c4b6288d88381b62b4663", size = 18066, upload-time = "2026-11-04T18:39:10.087Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b7/c7/7f415361c516b3bbc4a8b062758528b347ee4375283ecef6e2b31903d0c2/cuid2-3.1.0.tar.gz", hash = "sha256:ea5a8d2a6ad97f297cdd8fc6d9589abdfecc6c352b792311df870a9b63c5f72c", size = 18660, upload-time = "2026-11-22T19:35:31.207Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/01/77/721b908486cf336df2af390be1e77060a731aac089e86062614ff278ceaf/cuid2-2.2.1-py3-none-any.whl", hash = "sha256:56ecbc592c06cc241d90c8e047755426b825ddaacb32b4999975f893a8684ab5", size = 18773, upload-time = "2026-11-04T18:39:08.856Z" },
+    { url = "https://files.pythonhosted.org/packages/c1/58/87f378c06cf5f53eaf2438da8cdc49bd6c33fb485e058b8352106b4f607c/cuid2-3.1.0-py3-none-any.whl", hash = "sha256:ac71086ef838eb6c56082286f4b57d4e03340698b29662fa51a95f3138a2c3f3", size = 19392, upload-time = "2026-11-22T19:35:29.411Z" },
 ]
 
 [[package]]
